@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Star Wars - La Galaxia</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #000000, #0b0b2a);
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    color:#FFD700;
+    font-size:4rem;
+    text-shadow:0 0 20px #FFD700;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+nav{
+    background:#111;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:#FFD700;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+    box-shadow:0 0 15px rgba(255,215,0,0.2);
+}
+
+h2{
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.personaje{
+    background:#111;
+    padding:15px;
+    border-radius:10px;
+    width:250px;
+    text-align:center;
+}
+
+.personaje img{
+    width:100%;
+    border-radius:10px;
+}
+
+ul li{
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STAR WARS</h1>
+    <p>Una galaxia muy, muy lejana...</p>
+</header>
+
+<nav>
+    <a href="#historia">Historia</a>
+    <a href="#personajes">Personajes</a>
+    <a href="#datos">Datos Curiosos</a>
+</nav>
+
+<section id="historia">
+
+<div class="card">
+<h2>📖 Historia de Star Wars</h2>
+
+<p>
+Star Wars es una de las sagas de ciencia ficción más famosas del mundo.
+Fue creada por George Lucas y comenzó en 1977 con el estreno de la primera película.
+</p>
+
+<br>
+
+<p>
+La historia se desarrolla en una galaxia lejana donde los Jedi protegen la paz utilizando la Fuerza, una energía misteriosa que conecta a todos los seres vivos.
+Los Sith, sus enemigos, buscan utilizar el lado oscuro de la Fuerza para obtener poder y controlar la galaxia.
+</p>
+
+<br>
+
+<p>
+A lo largo de las películas vemos las aventuras de personajes legendarios como Luke Skywalker, Leia Organa, Han Solo, Yoda y Darth Vader.
+</p>
+</div>
+
+</section>
+
+<section id="personajes">
+
+<div class="card">
+<h2>🌟 Personajes Principales</h2>
+
+<div class="galeria">
+
+<div class="personaje">
+<img src="img/luke.jpg" alt="Luke">
+<h3>Luke Skywalker</h3>
+<p>Héroe Jedi que lucha para restaurar la paz.</p>
+</div>
+
+<div class="personaje">
+<img src="img/vader.jpg" alt="Vader">
+<h3>Darth Vader</h3>
+<p>Uno de los villanos más icónicos del cine.</p>
+</div>
+
+<div class="personaje">
+<img src="img/yoda.jpg" alt="Yoda">
+<h3>Yoda</h3>
+<p>Maestro Jedi conocido por su sabiduría.</p>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<section id="datos">
+
+<div class="card">
+<h2>🚀 Datos Curiosos</h2>
+
+<ul>
+<li>⭐ La primera película se estrenó en 1977.</li>
+<li>⭐ George Lucas creó todo el universo Star Wars.</li>
+<li>⭐ Darth Vader es uno de los villanos más famosos de la historia.</li>
+<li>⭐ Yoda tiene una forma única de hablar.</li>
+<li>⭐ Existen series, videojuegos, cómics y novelas de Star Wars.</li>
+<li>⭐ La frase "Que la Fuerza te acompañe" es conocida en todo el mundo.</li>
+<li>⭐ El Halcón Milenario es una de las naves más famosas de la saga.</li>
+<li>⭐ Star Wars ha ganado numerosos premios cinematográficos.</li>
+</ul>
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+<h2>🎬 Video</h2>
+
+<iframe width="100%" height="500"
+src="https://www.youtube.com/embed/8Qn_spdM5Zg"
+title="Star Wars"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+<p>Proyecto Escolar - Star Wars © 2026</p>
+</footer>
+
+</body>
+</html>
